@@ -1,0 +1,39 @@
+PHOTO GALLERY
+
+Add or remove photos in the gallery folder beside textures.html.
+Supported formats: JPG, JPEG, PNG, WebP, AVIF and GIF (case-insensitive).
+Only files directly in that folder are included; subfolders are ignored.
+Use descriptive filenames: they also provide the images' accessibility text.
+The images in assets are separate banner/artwork files, not the gallery source.
+
+LOCAL PREVIEW
+Open PowerShell in this website folder, then run:
+  node .\site-tools.cjs serve
+Open http://127.0.0.1:4173/textures.html
+Use the refresh icon or reload the page after adding/removing photos.
+The preview scans the folder on every gallery refresh; no code edits or
+server restart are needed. Stop the preview with Ctrl+C.
+
+Six photos are shown at a time (or all photos if fewer than six exist).
+The refresh button prefers photos not currently visible. With twelve or
+more available, all six are different from the previous selection.
+Reloading the page also makes a new random selection; photos may reappear.
+
+DOUBLE-CLICK HTML / STATIC HOSTING
+Before opening HTML directly, or publishing a static copy, run:
+  node .\site-tools.cjs build
+This regenerates gallery-manifest.js from the current folder contents.
+The generated list works without a server or external service.
+Direct file previews cannot detect folder changes until this command runs.
+GITHUB PAGES
+The Publish website workflow builds and deploys the site on every push
+to the main branch. Adding/removing photos in the GitHub gallery folder,
+then committing the change, automatically updates the published gallery.
+For local folder edits, commit and push them to publish the changes.
+The deployment includes only the website HTML, CSS, browser scripts,
+assets and gallery folders, and CNAME. Local preview tools and tests
+are not included in the deployed site. Only the cropped 25-second
+audio previews are included; full masters stay outside this repository.
+
+TESTS
+  node --test .\site-tools.test.cjs

@@ -1,0 +1,143 @@
+{
+  "artist": "moduloak",
+  "artistUrl": "https://open.spotify.com/artist/1J8a5ioVkJuuvliIZoUEym",
+  "biography": "Electronic sounds from the Netherlands. Breakbeats with melodic tones and textures.",
+  "epUrl": "https://open.spotify.com/album/5CmMzBv1iCXQlzdBGdVfHI",
+  "channels": [
+    {
+      "name": "Instagram",
+      "url": "https://www.instagram.com/moduloak/"
+    },
+    {
+      "name": "YouTube",
+      "url": "https://www.youtube.com/@moduloak"
+    },
+    {
+      "name": "Facebook",
+      "url": "https://www.facebook.com/moduloak"
+    }
+  ],
+  "tracks": [
+    {
+      "name": "With You",
+      "url": "https://open.spotify.com/track/3qqQLrOrMXPqZ68L8WQdqn",
+      "release": "Drifting Lines",
+      "year": 2026,
+      "artwork": "assets/with-you-cover.jpg",
+      "preview": "assets/with-you-preview.wav",
+      "previewStartSeconds": 133,
+      "previewSeconds": 25
+    },
+    {
+      "name": "Undercurrent",
+      "url": "https://open.spotify.com/track/3d8CqeJqhjy0ebRpmW8AaZ",
+      "release": "Undercurrent",
+      "year": 2025,
+      "artwork": "assets/undercurrent-cover.jpg",
+      "preview": "assets/undercurrent-preview.wav",
+      "previewStartSeconds": 189,
+      "previewSeconds": 25
+    },
+    {
+      "name": "Marram",
+      "url": "https://open.spotify.com/track/0fb1n5jfjREwhmiUvSunId",
+      "release": "Marram",
+      "year": 2025,
+      "artwork": "assets/marram-cover.jpg",
+      "preview": "assets/marram-preview.wav",
+      "previewStartSeconds": 173,
+      "previewSeconds": 25
+    },
+    {
+      "name": "Sunburn",
+      "url": "https://open.spotify.com/track/1lEPZ5FHYDOvdDqnJl11ti",
+      "release": "Sunburn",
+      "year": 2025,
+      "artwork": "assets/sunburn-cover.jpg",
+      "preview": "assets/sunburn-preview.wav",
+      "previewStartSeconds": 123,
+      "previewSeconds": 25
+    },
+    {
+      "name": "Dunes",
+      "url": "https://open.spotify.com/track/2WueFLzrKOkFT37rNzBsx4",
+      "release": "Dunes",
+      "year": 2025,
+      "artwork": "assets/dunes-cover.jpg",
+      "preview": "assets/dunes-preview.wav",
+      "previewStartSeconds": 177,
+      "previewSeconds": 25
+    },
+    {
+      "name": "Sea",
+      "url": "https://open.spotify.com/track/6bR1nFBJfuacD0pd8oHCM1",
+      "release": "Sea",
+      "year": 2022,
+      "artwork": "assets/sea-cover.jpg",
+      "preview": null,
+      "previewSeconds": null
+    }
+  ],
+  "photography": [
+    {
+      "file": "assets/coast.jpg",
+      "description": "A dark coastline beneath a layered grey sky",
+      "credit": "moduloak"
+    },
+    {
+      "file": "assets/still-water.jpg",
+      "description": "Still water and hills in soft evening light",
+      "credit": "moduloak"
+    },
+    {
+      "file": "assets/waterfall.jpg",
+      "description": "A waterfall seen from behind a moss-covered rock arch",
+      "credit": "moduloak"
+    },
+    {
+      "file": "assets/dusk.jpg",
+      "description": "Blue and gold evening clouds above a low horizon",
+      "credit": "moduloak"
+    },
+    {
+      "file": "assets/clouds.jpg",
+      "description": "Sculptural grey clouds in a pale blue sky",
+      "credit": "moduloak"
+    },
+    {
+      "file": "assets/city-lines.jpg",
+      "description": "A bridge crossing above water and a city skyline",
+      "credit": "moduloak"
+    },
+    {
+      "file": "assets/night-train.jpg",
+      "description": "A train on a warmly lit underground platform",
+      "credit": "moduloak"
+    },
+    {
+      "file": "assets/architecture.jpg",
+      "description": "Repeating geometric layers of a sculptural building",
+      "credit": "moduloak"
+    },
+    {
+      "file": "assets/mineral-blue.jpg",
+      "description": "Blue, silver and rust-coloured mineral textures",
+      "credit": "moduloak"
+    },
+    {
+      "file": "assets/mineral-violet.jpg",
+      "description": "Violet and pink crystal formations",
+      "credit": "moduloak"
+    },
+    {
+      "file": "assets/mineral-gold.jpg",
+      "description": "Golden angular crystal formations",
+      "credit": "moduloak"
+    },
+    {
+      "file": "assets/mineral-silver.jpg",
+      "description": "Black and silver crystalline textures",
+      "credit": "moduloak"
+    }
+  ]
+}

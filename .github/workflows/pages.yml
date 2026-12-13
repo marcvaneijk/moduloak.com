@@ -1,0 +1,47 @@
+name: Publish website
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out website
+        uses: actions/checkout@v4
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Check gallery tooling
+        run: node --test site-tools.test.cjs
+      - name: Generate gallery image list
+        run: node site-tools.cjs build
+      - name: Prepare public website files
+        run: |
+          mkdir _site
+          cp index.html textures.html about.html site.css gallery.js gallery-manifest.js CNAME _site/
+          cp -R assets gallery _site/
+      - name: Set up Pages
+        uses: actions/configure-pages@v5
+      - name: Upload website
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - name: Publish website
+        id: deployment
+        uses: actions/deploy-pages@v5
