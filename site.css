@@ -163,7 +163,8 @@ html{color-scheme:dark}.audio-preview audio{color-scheme:dark}
       .night-gallery .tracks .release-feature{margin-bottom:0}
       .night-gallery .release-details .audio-preview{max-width:360px}
       .night-gallery .about-banner{background:var(--surface)}
-      .night-gallery .about-banner-image{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform:scaleX(-1)}
+      .night-gallery .about-banner-image{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+      .night-gallery .about-banner::after{content:none}
       .night-gallery .about-banner::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,#0b141ce6,transparent 85%);pointer-events:none}
       .night-gallery .about-banner .image-caption{z-index:2}
       .night-gallery .about-grid{grid-template-columns:minmax(0,1fr)}
